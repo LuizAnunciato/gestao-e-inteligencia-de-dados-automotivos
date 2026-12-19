@@ -56,7 +56,7 @@ A tabela abaixo apresenta os 14 automóveis associados aos identificadores de cl
 
 ### 6. Tratamento adotado
 
-Os registros serão mantidos na base original e separados para análise durante o processo de importação, caso não seja possível identificar os clientes correspondentes.
+Os registros serão mantidos na base original e separados para análise durante o processo de importação. Caso não seja possível encontrar os clientes correspondentes, os 14 registros não serão inseridos na tabela Automoveis enquanto a inconsistência persistir. 
 
 ### 7. Conclusão
 
